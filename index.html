@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bilge Evran · Coastal and Harbor Engineering</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="page-layout">
+      <header class="profile">
+        <img
+          class="profile-photo"
+          src="photo.jpeg"
+          alt="Portrait of Bilge Evran"
+        />
+        <h1>Bilge Evran</h1>
+        <p class="profile-role">MSc Candidate · Project Assistant</p>
+        <p>METU Coastal and Harbor Engineering</p>
+
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#About">About</a>
+          <a href="#Research">Research</a>
+          <a href="#Education">Education</a>
+          <a href="#Experience">Experience</a>
+          <a href="#Projects">Projects</a>
+          <a href="#Skills">Skills</a>
+          <a href="#Resume">Resume</a>
+        </nav>
+        <div class="profile-links">
+          <a
+            href="https://www.linkedin.com/in/bilgeevran/"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect
+                x="2"
+                y="2"
+                width="20"
+                height="20"
+                rx="2"
+                fill="currentColor"
+              />
+              <g fill="var(--background)">
+                <circle cx="7" cy="8" r="1.4" />
+                <path
+                  d="M6 10h2v8H6zm4 0h2v1c1-2 6-2 6 2v5h-2v-5c0-2-3-2-3 0v5h-3z"
+                />
+              </g>
+            </svg>
+          </a>
+
+          <a
+            href="https://scholar.google.com/citations?hl=en&amp;user=Okw0XSsAAAAJ"
+            aria-label="Google Scholar"
+            title="Google Scholar"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M12 2 0 12l12 10 12-10z" />
+              <circle
+                cx="12"
+                cy="16"
+                r="6"
+                fill="currentColor"
+                stroke="var(--background)"
+                stroke-width="1.1"
+              />
+            </svg>
+          </a>
+
+          <a
+            href="https://orcid.org/0009-0005-6545-7460"
+            aria-label="ORCID"
+            title="ORCID"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="11" fill="currentColor" />
+              <g fill="var(--background)">
+                <circle cx="7" cy="7" r="1.1" />
+                <path
+                  d="M6 9h2v9H6zm4-3h3a6 6 0 0 1 0 12h-3zm2 2v8h1a4 4 0 0 0 0-8z"
+                  fill-rule="evenodd"
+                />
+              </g>
+            </svg>
+          </a>
+          <!-- end of ORCID link -->
+
+          <a
+            class="cv-mini"
+            href="Bilge-Evran-CV.pdf"
+            download
+            aria-label="Download CV as PDF"
+            title="Download CV (PDF)"
+          >
+            CV ↓
+          </a>
+        </div>
+        <!-- end of icon row -->
+      </header>
+
+      <main id="main-content">
+        <section id="About">
+          <h2>About</h2>
+          <p>
+            At Middle East Technical University (METU), I am pursuing an MSc in
+            Civil Engineering, specializing in Coastal and Harbor Engineering.
+          </p>
+          <p>
+            My academic and research experience includes numerical wave
+            modeling, computational fluid dynamics, and coastal engineering
+            applications. My interests lie in coastal hydrodynamics and the use
+            of computational methods to investigate coastal processes.
+          </p>
+        </section>
+        <section id="Research">
+          <h2>Research</h2>
+          <h3>Machine Learning-Based Active Wave Generation and Absorption</h3>
+          <p>
+            My current research focuses on developing a machine-learning-based
+            active wave absorption system for a piston-type wavemaker. The work
+            involves numerical modeling in OpenFOAM using olaFlow, with
+            particular emphasis on moving-mesh simulations, wave propagation,
+            free-surface measurements, and wave reflection analysis.
+          </p>
+          <p>
+            The objective is to integrate a machine-learning-based controller
+            that adjusts piston motion in response to reflected waves, reducing
+            unwanted reflections within the flume. The proposed approach will be
+            evaluated against conventional active wave absorption methods under
+            comparable wave conditions.
+          </p>
+
+          <figure class="research-figure">
+            <video controls muted loop playsinline preload="metadata">
+              <source src="wave-flume-animation.mp4" type="video/mp4" />
+              Your browser does not support video playback.
+            </video>
+
+            <figcaption>
+              Numerical simulation of wave generation using a moving piston-type
+              wavemaker.
+            </figcaption>
+          </figure>
+
+          <figure class="research-figure">
+            <a
+              href="ml_controlled_wave_flume_schematic_2.png"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="ml_controlled_wave_flume_schematic_2.png"
+                alt="Schematic of the proposed machine-learning-based active wave absorption system"
+                loading="lazy"
+              />
+            </a>
+
+            <figcaption>
+              Machine-learning-based active wave absorption system showing
+              wave-gauge feedback and piston motion correction.
+            </figcaption>
+          </figure>
+        </section>
+        <section id="Education">
+          <h2>Education</h2>
+          <div class="entry">
+            <div class="entry-date">2025 - Present</div>
+
+            <div class="entry-body">
+              <h3>M.Sc., Civil Engineering</h3>
+              <p class="institution">Middle East Technical University (METU)</p>
+              <p class="field">
+                Coastal and Harbor Engineering · GPA: 3.71 / 4.00
+              </p>
+              <p>
+                <strong>Thesis:</strong>
+                <em>
+                  Development of a Machine Learning-Based Active Wave Generation
+                  and Absorption System.
+                </em>
+              </p>
+              <p><strong>Advisor:</strong> Asst. Prof. Dr. Cüneyt Baykal</p>
+              <p>
+                Ongoing research on numerical wave flumes and
+                machine-learning-based wave control.
+              </p>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-date">2020 - 2025</div>
+
+            <div class="entry-body">
+              <h3>B.Sc., Civil Engineering</h3>
+              <p class="institution">Middle East Technical University (METU)</p>
+              <p class="field">GPA: 2.86 / 4.00</p>
+              <p>
+                Undergraduate education covering the principal disciplines of
+                civil engineering.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="Experience">
+          <h2>Experience</h2>
+
+          <div class="entry">
+            <div class="entry-date">Present</div>
+
+            <div class="entry-body">
+              <h3>Project Assistant</h3>
+              <p class="institution">Middle East Technical University (METU)</p>
+              <p class="field">Coastal and Ocean Engineering Division</p>
+              <p>
+                Contributed to coastal engineering research and consultancy
+                projects involving metocean assessments, numerical wave
+                modeling, coastal hydrodynamics, and sediment transport. Project
+                activities include processing environmental datasets, preparing
+                numerical models, evaluating engineering results, and
+                contributing to technical reports.
+              </p>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-date">Jul – Sep 2023</div>
+
+            <div class="entry-body">
+              <h3>Research Intern</h3>
+              <p class="institution">Michigan State University</p>
+              <p class="field">
+                Department of Civil and Environmental Engineering
+              </p>
+              <p>
+                Conducted laboratory testing of concrete and asphalt samples
+                collected from various roadways. Developed an Excel database to
+                organize sample properties, locations, photographs, and
+                corresponding test results.
+              </p>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-date">Aug 2022</div>
+
+            <div class="entry-body">
+              <h3>Civil Engineering Intern</h3>
+              <p class="institution">Yıldızlar Construction and Trading Inc.</p>
+              <p class="field">Construction Project Management</p>
+              <p>
+                Assisted with project documentation and construction progress
+                reporting. Gained experience in developing work breakdown
+                structures (WBS) for a 45,000-seat stadium project and
+                organizing project records.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="Projects">
+          <h2>Selected Projects</h2>
+
+          <div class="entry">
+            <div class="entry-date">2026</div>
+
+            <div class="entry-body">
+              <h3>Marmara Sea Pipeline Coastal Assessment</h3>
+              <p class="field">
+                Wave Climate · Coastal Processes · Sediment Transport
+              </p>
+              <p>
+                Contributed to a coastal engineering assessment for submarine
+                pipeline crossings in the Marmara Sea. The study covered wind
+                and wave climate, extreme marine conditions, numerical wave
+                transformation using SWAN, and wave-induced sediment processes.
+              </p>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-date">2026</div>
+
+            <div class="entry-body">
+              <h3>Kiyanly Coastal Engineering Assessment</h3>
+              <p class="field">
+                Hydrodynamics · Numerical Modeling · Sediment Transport
+              </p>
+              <p>
+                Contributed to a coastal engineering study for an industrial
+                facility in Turkmenistan. The assessment involved metocean
+                analysis, SWAN wave transformation, Delft3D hydrodynamic
+                modeling, and sediment transport investigations.
+              </p>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-date">2026</div>
+
+            <div class="entry-body">
+              <h3>Coastal Hazard Assessment, Indonesia</h3>
+              <p class="field">
+                Extreme Wave Analysis · Climate Projections · SWAN
+              </p>
+              <p>
+                Contributed to an IAEA coordinated research project concerning
+                coastal conditions at a proposed nuclear power plant site in
+                Indonesia. The study included bathymetric analysis, extreme wind
+                and wave statistics, numerical wave transformation, and climate
+                change projections.
+              </p>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-date">2026</div>
+
+            <div class="entry-body">
+              <h3>Tuzla Naval Academy Pier Assessment</h3>
+              <p class="field">Metocean Analysis · Wave Climate · SWAN</p>
+              <p>
+                Contributed to a wind and wave assessment for a pier facility in
+                Tuzla, Istanbul. The study examined long-term and extreme wind
+                and wave conditions, coastal wave transformation, and nearshore
+                design wave characteristics.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="Skills">
+          <h2>Technical Skills</h2>
+
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3>Coastal & Hydraulic Modeling</h3>
+              <p>SWAN · SWANOne · Delft3D · HEC-RAS</p>
+            </div>
+
+            <div class="skill-group">
+              <h3>CFD & Wave Flumes</h3>
+              <p>OpenFOAM · olaFlow · waves2Foam</p>
+            </div>
+
+            <div class="skill-group">
+              <h3>Offshore Hydrodynamics</h3>
+              <p>WAMIT · HAMS · OpenFAST</p>
+            </div>
+
+            <div class="skill-group">
+              <h3>Programming & Computing</h3>
+              <p>Python · MATLAB · Bash · Linux · WSL · HPC · SLURM</p>
+            </div>
+
+            <div class="skill-group">
+              <h3>Data & Visualization</h3>
+              <p>
+                ParaView · Surfer · QGIS · Google Earth Pro · Microsoft Excel
+              </p>
+            </div>
+
+            <div class="skill-group">
+              <h3>Engineering & 3D Design</h3>
+              <p>
+                Rhinoceros 3D · AutoCAD · Revit · Navisworks · Synchro ·
+                Primavera · Slide2
+              </p>
+            </div>
+          </div>
+
+          <div class="skills-languages">
+            <h3>Languages</h3>
+            <p>Turkish (Native) · English (Fluent)</p>
+          </div>
+        </section>
+
+        <section id="Resume">
+          <h2>Resume</h2>
+          <a class="cv-download" href="Bilge-Evran-CV.pdf" download>
+            Download CV <span aria-hidden="true">↓</span>
+          </a>
+        </section>
+      </main>
+    </div>
+    <script>
+      const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
+      const sections = navLinks
+        .map((link) => document.getElementById(link.hash.slice(1)))
+        .filter(Boolean);
+
+      function highlightVisibleSection() {
+        let activeSection = sections[0];
+        const readingLine =
+          parseFloat(getComputedStyle(sections[0]).scrollMarginTop) + 2;
+
+        for (const section of sections) {
+          if (section.getBoundingClientRect().top <= readingLine) {
+            activeSection = section;
+          }
+        }
+
+        const atBottom =
+          window.scrollY > 0 &&
+          window.scrollY + window.innerHeight >=
+            document.documentElement.scrollHeight - 2;
+
+        if (atBottom) {
+          activeSection = sections[sections.length - 1];
+        }
+
+        for (const link of navLinks) {
+          if (link.hash === `#${activeSection?.id}`) {
+            link.setAttribute("aria-current", "location");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        }
+      }
+
+      window.addEventListener("scroll", highlightVisibleSection, {
+        passive: true,
+      });
+      window.addEventListener("resize", highlightVisibleSection);
+      window.addEventListener("load", highlightVisibleSection);
+      highlightVisibleSection();
+
+      // Start the looping demonstration unless the viewer prefers reduced motion.
+      const flumeVideo = document.querySelector(".research-figure video");
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        flumeVideo.play().catch(() => {
+          // Playback can still be started with the native controls.
+        });
+      }
+    </script>
+  </body>
+</html>

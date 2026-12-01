@@ -1,0 +1,366 @@
+/* Shared colors, type and spacing */
+:root {
+  color-scheme: dark;
+  --background: #151219;
+  --panel: #201b23;
+  --text: #e0d4df;
+  --rose: #e2b6cf;
+  --lavender: #c0abdc;
+  --muted: #bbaebc;
+  --line: #473947;
+  --serif: Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --page-inset: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: var(--page-inset);
+  background: var(--background);
+  color: var(--text);
+  font: 400 0.89rem/1.75 var(--mono);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: var(--rose);
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.17;
+}
+
+p {
+  margin: 0.7rem 0 0;
+}
+a {
+  color: var(--lavender);
+}
+a:focus-visible,
+video:focus-visible {
+  outline: 2px solid var(--lavender);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  z-index: 1;
+  padding: 0.4rem 1rem;
+  background: var(--panel);
+  transform: translateY(-150%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Profile and navigation */
+.page-layout {
+  display: grid;
+  grid-template-columns: minmax(13rem, 18rem) minmax(0, 45rem);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  justify-content: center;
+}
+
+.profile {
+  position: sticky;
+  top: var(--page-inset);
+  align-self: start;
+  padding: 3px;
+}
+
+.profile-photo {
+  display: block;
+  width: 7rem;
+  height: 7rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.profile h1 {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+}
+.profile p {
+  font-size: 0.82rem;
+}
+
+.profile .profile-role {
+  color: var(--lavender);
+  font-size: 0.73rem;
+  letter-spacing: 0.065em;
+  text-transform: uppercase;
+}
+
+.site-nav,
+.profile-links {
+  display: flex;
+  margin-top: 1.4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.site-nav {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 2rem;
+  color: var(--muted);
+  font-size: 0.76rem;
+  letter-spacing: 0.07em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.site-nav a::before {
+  content: "";
+  width: 0.8rem;
+  height: 1px;
+  background: currentColor;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: var(--rose);
+}
+.site-nav a[aria-current] {
+  color: var(--rose);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.site-nav a[aria-current]::before {
+  width: 1.5rem;
+}
+
+.profile-links {
+  gap: 0.2rem;
+}
+.profile-links a {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+}
+.profile-links svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+.profile-links a:hover {
+  color: var(--rose);
+}
+
+/* Reading column */
+main {
+  min-width: 0;
+}
+main section {
+  scroll-margin-top: var(--page-inset);
+}
+main section + section {
+  margin-top: 3.1rem;
+}
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+}
+h2::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+h3 {
+  font-size: 1.3rem;
+}
+#Research > h3 {
+  max-width: 36ch;
+  font-size: 1.55rem;
+}
+
+.research-figure {
+  width: min(100%, 28rem);
+  margin: 1.4rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 0.45rem;
+  background: var(--panel);
+}
+.research-figure a,
+.research-figure img,
+.research-figure video {
+  display: block;
+  width: 100%;
+}
+.research-figure a:focus-visible {
+  outline-offset: -3px;
+}
+figcaption {
+  padding: 0.65rem 1rem;
+  color: var(--muted);
+  font-size: 0.76rem;
+}
+
+/* Education, experience and projects share the same dated entry layout. */
+.entry {
+  display: grid;
+  grid-template-columns: 7.6rem minmax(0, 1fr);
+  gap: 1.25rem;
+  padding-block: 1.25rem;
+}
+.entry + .entry {
+  border-top: 1px solid var(--line);
+}
+.entry-date {
+  padding-top: 0.15rem;
+  color: var(--lavender);
+  font-size: 0.76rem;
+}
+.entry-body .institution {
+  margin-top: 0.4rem;
+  font-weight: 600;
+}
+.entry-body .field {
+  margin-top: 0.35rem;
+  color: var(--lavender);
+  font-size: 0.8rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+.skill-group {
+  padding: 1rem;
+  background: var(--panel);
+  border-left: 2px solid var(--line);
+}
+.skill-group h3,
+.skills-languages h3 {
+  font-size: 1.15rem;
+}
+.skill-group p,
+.skills-languages p {
+  font-size: 0.83rem;
+}
+.skills-languages {
+  margin-top: 1.25rem;
+}
+
+.cv-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid var(--lavender);
+  border-radius: 0.3rem;
+  text-decoration: none;
+}
+.cv-download:hover {
+  background: var(--lavender);
+  color: var(--background);
+}
+
+/* Leave room for every sidebar target to land at the same reading position. */
+#Resume {
+  min-height: calc(100dvh - 2 * var(--page-inset));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Compact the stationary sidebar on shorter desktop windows. */
+@media (min-width: 52.01rem) and (max-height: 48rem) {
+  .profile-photo {
+    width: 5.5rem;
+    height: 5.5rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .site-nav,
+  .profile-links {
+    margin-top: 0.7rem;
+    padding-top: 0.5rem;
+  }
+
+  .site-nav a {
+    min-height: 1.65rem;
+  }
+}
+
+@media (max-width: 52rem), (max-height: 32rem) {
+  .page-layout {
+    grid-template-columns: minmax(0, 45rem);
+  }
+  .profile {
+    position: static;
+  }
+  .site-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0 1.1rem;
+  }
+  .site-nav a::before {
+    display: none;
+  }
+}
+
+@media (max-width: 36rem) {
+  .entry,
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+  .entry {
+    gap: 0.35rem;
+  }
+}
+
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.profile-links {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.profile-links .cv-mini {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: 1.5rem;
+  margin-left: 0.25rem;
+  padding: 0 0.45rem;
+  border: 1px solid #b39ddb;
+  border-radius: 4px;
+  color: #b39ddb;
+  font-size: 0.72rem;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+}
